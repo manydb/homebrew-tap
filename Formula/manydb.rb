@@ -1,7 +1,7 @@
 class Manydb < Formula
   desc "Database client for the terminal and the browser, driven by tmux-style keys"
   homepage "https://github.com/manydb/engine"
-  version "0.2.0"
+  version "0.2.1"
   license :cannot_represent
 
   # `brew install --HEAD manydb/tap/manydb` builds the dev branch: `make web` downloads the web app
@@ -15,23 +15,23 @@ class Manydb < Formula
   # The release archives hold the binary (with the web app built in), the README and the man page.
   on_macos do
     on_arm do
-      url "https://github.com/manydb/engine/releases/download/v0.2.0/manydb_0.2.0_darwin_arm64.tar.gz"
-      sha256 "b9656e111e020506ac10cbee82ac6a293d77dcb181d3338ab2ffda8b5ad1b68e"
+      url "https://github.com/manydb/engine/releases/download/v0.2.1/manydb_0.2.1_darwin_arm64.tar.gz"
+      sha256 "862eeeca8bc64bdedd81beb34a5d35e14ad55706279f5032c21ea492716634a8"
     end
     on_intel do
-      url "https://github.com/manydb/engine/releases/download/v0.2.0/manydb_0.2.0_darwin_amd64.tar.gz"
-      sha256 "d3b83c66b5a22543bab04cb96e9e01f4f9c56b46a18d1c08694a4576a9cb405c"
+      url "https://github.com/manydb/engine/releases/download/v0.2.1/manydb_0.2.1_darwin_amd64.tar.gz"
+      sha256 "d3aa6c7028ecf2381eb4f2bce1536a630558c74e8a3e053bcee5126d5aca8f7a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/manydb/engine/releases/download/v0.2.0/manydb_0.2.0_linux_arm64.tar.gz"
-      sha256 "463ae5a7a3ba82485088296eff92cfe63d4ba93a76e4f75aa7774deebaf8aa09"
+      url "https://github.com/manydb/engine/releases/download/v0.2.1/manydb_0.2.1_linux_arm64.tar.gz"
+      sha256 "4a66320bc32e55a7ad23cdeefab4229013ebc9d6ebd7bc66e20fb02f2054ab7c"
     end
     on_intel do
-      url "https://github.com/manydb/engine/releases/download/v0.2.0/manydb_0.2.0_linux_amd64.tar.gz"
-      sha256 "b6e04a301962f15b9d749f743b7061761727fb41bb633f9e2d70a7dc1715f710"
+      url "https://github.com/manydb/engine/releases/download/v0.2.1/manydb_0.2.1_linux_amd64.tar.gz"
+      sha256 "f193577701348ec9924d4afd932ff7647e473f77adb63b40702a48382aa85a17"
     end
   end
 
