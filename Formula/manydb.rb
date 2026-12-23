@@ -1,7 +1,7 @@
 class Manydb < Formula
   desc "Database client for the terminal and the browser, driven by tmux-style keys"
   homepage "https://github.com/manydb/engine"
-  version "0.2.1"
+  version "0.2.2"
   license :cannot_represent
 
   # `brew install --HEAD manydb/tap/manydb` builds the dev branch: `make web` downloads the web app
@@ -15,23 +15,23 @@ class Manydb < Formula
   # The release archives hold the binary (with the web app built in), the README and the man page.
   on_macos do
     on_arm do
-      url "https://github.com/manydb/engine/releases/download/v0.2.1/manydb_0.2.1_darwin_arm64.tar.gz"
-      sha256 "862eeeca8bc64bdedd81beb34a5d35e14ad55706279f5032c21ea492716634a8"
+      url "https://github.com/manydb/engine/releases/download/v0.2.2/manydb_0.2.2_darwin_arm64.tar.gz"
+      sha256 "106a79b230760db20b2f2b53480fb489cec91ec84be4d4795e4dc3fe7bdece15"
     end
     on_intel do
-      url "https://github.com/manydb/engine/releases/download/v0.2.1/manydb_0.2.1_darwin_amd64.tar.gz"
-      sha256 "d3aa6c7028ecf2381eb4f2bce1536a630558c74e8a3e053bcee5126d5aca8f7a"
+      url "https://github.com/manydb/engine/releases/download/v0.2.2/manydb_0.2.2_darwin_amd64.tar.gz"
+      sha256 "b7a5c0bb9b936abc11edb22e68f1300b3a9b560f53ddc6b3083bc37eca357412"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/manydb/engine/releases/download/v0.2.1/manydb_0.2.1_linux_arm64.tar.gz"
-      sha256 "4a66320bc32e55a7ad23cdeefab4229013ebc9d6ebd7bc66e20fb02f2054ab7c"
+      url "https://github.com/manydb/engine/releases/download/v0.2.2/manydb_0.2.2_linux_arm64.tar.gz"
+      sha256 "6c2ed659fd1cef443fbfc77c243a2f52c1388f3c171fd581ec0dd2557ebf5ad9"
     end
     on_intel do
-      url "https://github.com/manydb/engine/releases/download/v0.2.1/manydb_0.2.1_linux_amd64.tar.gz"
-      sha256 "f193577701348ec9924d4afd932ff7647e473f77adb63b40702a48382aa85a17"
+      url "https://github.com/manydb/engine/releases/download/v0.2.2/manydb_0.2.2_linux_amd64.tar.gz"
+      sha256 "2ba3610a2ebd45d0001563cf55cbd33e8cf351f141795e263c47f1145be6d3f3"
     end
   end
 
